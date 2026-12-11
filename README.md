@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Auditron README</title>
-</head>
-<body>
+  <header align="center">
+    <h1>🤖 AUDITRON</h1>
+    <p><strong>AI-Powered Financial Audit Assistant</strong></p>
+    <p><em>Intelligent tax compliance and financial analysis, powered by Agentic AI.</em></p>
+  </header>
 
 
   <h2>📋 Overview</h2>
