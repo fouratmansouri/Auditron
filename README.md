@@ -5,8 +5,7 @@
   <title>Auditron README</title>
 </head>
 <body>
-  <h1>🤖 Auditron README 🧮</h1>
-  <img src="https://i.imgur.com/TTsSThH.jpeg" alt="Auditron Logo" style="width:50%; height:auto;">
+
 
   <h2>📋 Overview</h2>
   <p>
